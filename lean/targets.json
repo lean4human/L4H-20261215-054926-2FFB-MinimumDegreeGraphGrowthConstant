@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-054926-2FFB-MinimumDegreeGraphGrowthConstant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d0bb15b578c585cab3bc521ddc20dc5b05f5200d8a069a300bdbce1ee061dea8",
+      "source": {
+        "revision": "936d8017c24903ae2dc60c10e0d63fc035e1f5d9",
+        "path": "README.md",
+        "sha256": "7b2dc62e45271a9dcd22bf363ecf79d43c689598ce6eb9c5759794621aab72de",
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 21, Lemma A.3",
+        "prior_credit": "Dubin and Peled prove Lemma A.3 using enumeration by de Panafieu and Ramos and notation of Gruda and Peled."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is a unique positive solution of $x\\pi_d(x)/\\pi_{d+1}(x)=2d$. At this solution put $b=(2d/e)^d e^x\\pi_{d+1}(x)/x^{2d}=(2d/e)^d/(d!\\,x^{d-1}(2d-x))$. Then $g_d(k)=(b+o(1))^k k^{dk}$ as $k\\to\\infty$.",
+          "title": "Growth constant for labelled graphs with a degree constraint",
+          "value": "The growth constant provides a baseline for the comparison with atomic families."
+        },
+        "zh": {
+          "statement": "方程 $x\\pi_d(x)/\\pi_{d+1}(x)=2d$ 有唯一正解。在该解处令 $b=(2d/e)^d e^x\\pi_{d+1}(x)/x^{2d}=(2d/e)^d/(d!\\,x^{d-1}(2d-x))$。当 $k\\to\\infty$ 时有 $g_d(k)=(b+o(1))^k k^{dk}$。",
+          "title": "带最小度约束的标号图的增长常数",
+          "value": "增长常数用于和原子族的计数进行比较。"
+        }
+      }
+    }
+  }
 }
