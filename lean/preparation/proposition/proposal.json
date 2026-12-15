@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Lemma A.3. For every fixed d≥ 2,\n|G(d+1) k | = (bd +o(1))kkdk.",
+      "id": "graphgrowth",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 2 ≤ d → ∃ x : ℝ, meanEq d x ∧ (∀ y, meanEq d y → y = x) ∧\n    ∃ b : ℝ, b = (2*d/Real.exp 1)^d * (Real.exp x * tailProb (d+1) x) / x^(2*d) ∧\n      b = (2*d/Real.exp 1)^d / (Nat.factorial d * x^(d-1) * (2*d-x)) ∧\n      ∃ e : ℕ → ℝ, Filter.Tendsto e Filter.atTop (nhds 0) ∧\n        ∃ N : ℕ, ∀ k ≥ N, (graphCount d k : ℝ) = (b + e k)^k * (k : ℝ)^(d*k)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-936d8017c24903ae2dc60c10e0d63fc035e1f5d9",
+  "reading": {
+    "en": {
+      "contribution": "The degree constraint enters through a truncated Poisson mean.",
+      "credit": "Dubin and Peled prove Lemma A.3 using enumeration by de Panafieu and Ramos and notation of Gruda and Peled.",
+      "motivation": "The growth constant provides a baseline for the comparison with atomic families.",
+      "statement": "There is a unique positive solution of $x\\pi_d(x)/\\pi_{d+1}(x)=2d$. At this solution put $b=(2d/e)^d e^x\\pi_{d+1}(x)/x^{2d}=(2d/e)^d/(d!\\,x^{d-1}(2d-x))$. Then $g_d(k)=(b+o(1))^k k^{dk}$ as $k\\to\\infty$.",
+      "title": "Growth constant for labelled graphs with a degree constraint"
+    },
+    "zh": {
+      "contribution": "最小度约束通过截断泊松分布的均值进入增长率。",
+      "credit": "Dubin 和 Peled 在引理 A.3 中使用 de Panafieu 和 Ramos 的计数结果及 Gruda 和 Peled 的记号。",
+      "motivation": "增长常数用于和原子族的计数进行比较。",
+      "statement": "方程 $x\\pi_d(x)/\\pi_{d+1}(x)=2d$ 有唯一正解。在该解处令 $b=(2d/e)^d e^x\\pi_{d+1}(x)/x^{2d}=(2d/e)^d/(d!\\,x^{d-1}(2d-x))$。当 $k\\to\\infty$ 时有 $g_d(k)=(b+o(1))^k k^{dk}$。",
+      "title": "带最小度约束的标号图的增长常数"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-054926-2FFB-MinimumDegreeGraphGrowthConstant",
+  "review_scope": {
+    "boundary_cases": "The threshold allows missing graph orders for small k.",
+    "correspondence": {
+      "conclusion": "There is a unique positive solution of $x\\pi_d(x)/\\pi_{d+1}(x)=2d$. At this solution put $b=(2d/e)^d e^x\\pi_{d+1}(x)/x^{2d}=(2d/e)^d/(d!\\,x^{d-1}(2d-x))$. Then $g_d(k)=(b+o(1))^k k^{dk}$ as $k\\to\\infty$.",
+      "correspondence": "The complementary finite sum computes the Poisson tail. The vanishing error sequence lies inside the base of the kth power.",
+      "definitions": "Fix $d\\ge2$. Let $g_d(k)$ count simple graphs on $[k]$ with $dk-\\binom{d+1}2$ edges and minimum degree at least $d+1$. Write $\\pi_j(x)=\\Pr(\\mathrm{Poisson}(x)\\ge j)$.",
+      "hypotheses": "The mean equation uses a strictly positive Poisson parameter.",
+      "reviewer": "site-review-J0uOVV9qc3ikqkTIEt6aiZUlWiSRtPZEIcZ5WbTPCEw",
+      "scope": "p. 21, Lemma A.3",
+      "source_statement": "Lemma A.3. For every fixed d≥ 2,\n|G(d+1) k | = (bd +o(1))kkdk."
+    },
+    "dependencies": "Finite graph counts, real exponential and convergence of sequences.",
+    "domains": "Labelled finite graphs with real growth rate.",
+    "nonvacuity": "For large enough k the specified average degree exceeds the minimum degree.",
+    "preparer": "site-publication-936d8017c24903ae2dc60c10e0d63fc035e1f5d9",
+    "reviewer": "site-review-J0uOVV9qc3ikqkTIEt6aiZUlWiSRtPZEIcZ5WbTPCEw",
+    "source_sha256": "7b2dc62e45271a9dcd22bf363ecf79d43c689598ce6eb9c5759794621aab72de",
+    "target_digest": "d0bb15b578c585cab3bc521ddc20dc5b05f5200d8a069a300bdbce1ee061dea8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oren Dubin",
+      "Yuval Peled"
+    ],
+    "locator": "p. 21, Lemma A.3",
+    "path": "README.md",
+    "prior_credit": "Dubin and Peled prove Lemma A.3 using enumeration by de Panafieu and Ramos and notation of Gruda and Peled.",
+    "revision": "936d8017c24903ae2dc60c10e0d63fc035e1f5d9",
+    "sha256": "7b2dc62e45271a9dcd22bf363ecf79d43c689598ce6eb9c5759794621aab72de"
+  },
+  "source_digest": "7b2dc62e45271a9dcd22bf363ecf79d43c689598ce6eb9c5759794621aab72de",
+  "sources": {
+    "README.md": {
+      "sha256": "7b2dc62e45271a9dcd22bf363ecf79d43c689598ce6eb9c5759794621aab72de"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nnoncomputable def graphCount (d k : ℕ) : ℕ :=\n  ({G : SimpleGraph (Fin k) | G.edgeSet.ncard = d*k - Nat.choose (d+1) 2 ∧\n    ∀ v, d+1 ≤ (G.neighborSet v).ncard} : Set _).ncard\n\nnoncomputable def tailProb (j : ℕ) (x : ℝ) : ℝ :=\n  1 - Real.exp (-x) * ∑ i ∈ Finset.range j, x^i / Nat.factorial i\n\ndef meanEq (d : ℕ) (x : ℝ) : Prop :=\n  0 < x ∧ x * tailProb d x / tailProb (d+1) x = 2 * (d : ℝ)\n\ndef wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 2 ≤ d → ∃ x : ℝ, meanEq d x ∧ (∀ y, meanEq d y → y = x) ∧\n    ∃ b : ℝ, b = (2*d/Real.exp 1)^d * (Real.exp x * tailProb (d+1) x) / x^(2*d) ∧\n      b = (2*d/Real.exp 1)^d / (Nat.factorial d * x^(d-1) * (2*d-x)) ∧\n      ∃ e : ℕ → ℝ, Filter.Tendsto e Filter.atTop (nhds 0) ∧\n        ∃ N : ℕ, ∀ k ≥ N, (graphCount d k : ℝ) = (b + e k)^k * (k : ℝ)^(d*k)",
+    "state": "preparing",
+    "target_digest": "d0bb15b578c585cab3bc521ddc20dc5b05f5200d8a069a300bdbce1ee061dea8"
+  },
+  "target_id": "proposition"
+}

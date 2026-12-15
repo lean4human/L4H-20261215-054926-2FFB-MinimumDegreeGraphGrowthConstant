@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For dimension two the conditioned mean target four exceeds the truncation threshold three, as required for a positive solution.",
+      "clause": "graphgrowth",
+      "conclusion": "The two expressions for the growth constant agree and the constrained graph count tends to its stated exponential form.",
+      "definitions": "The truncated Poisson tail subtracts the lower finite sum from one and corresponds to the conditioned mean equation.",
+      "dependencies": "The Poisson recurrence yields the second constant formula and the constrained degree enumeration with Stirling yields the count.",
+      "hypotheses": "The minimum degree is d plus one and the edge count is d times order minus the simplex correction.",
+      "nonvacuity": "The conditioned mean tends to d plus one at vanishing positive parameter and grows without bound, giving an interior crossing.",
+      "quantifiers": "For each fixed integer dimension at least two the target defines a unique positive Poisson parameter then asserts an eventual count expansion.",
+      "scope_and_credit": "Lemma A.3 uses the formula of de Panafieu and Ramos with the rate notation of Gruda and Peled.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b6f45d573f093f81979a01c6e5535f2a5db922dac772e557b7fa695f9881256c",
+  "repository": "lean4human/L4H-20261215-054926-2FFB-MinimumDegreeGraphGrowthConstant",
+  "reviewer_operation": "site-review-J0uOVV9qc3ikqkTIEt6aiZUlWiSRtPZEIcZ5WbTPCEw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For each fixed integer dimension at least two the target defines a unique positive Poisson parameter then asserts an eventual count expansion. The two expressions for the growth constant agree and the constrained graph count tends to its stated exponential form. The Poisson recurrence yields the second constant formula and the constrained degree enumeration with Stirling yields the count. Lemma A.3 uses the formula of de Panafieu and Ramos with the rate notation of Gruda and Peled.",
+  "source_digest": "7b2dc62e45271a9dcd22bf363ecf79d43c689598ce6eb9c5759794621aab72de",
+  "target_id": "proposition"
+}
